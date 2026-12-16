@@ -4,8 +4,8 @@
   "lessons": 50,
   "videos": 63,
   "sha256": {
-    "catalog.json": "ea76a0ff09dce066b4a67310371d523e92ae7505d545aa38de4ce92eaaa286d3",
+    "catalog.json": "97d3cbd0d18703d39787b7cddc1d65977b07a313a0d88b787de414d87d41768c",
     "lessons.json": "566dba9da7a13e0da6d0567869cdd6ee7c25eb7afd5030388bfc8bcab60172a5",
-    "knowledge.sqlite": "903d72c441b434cb11cc080439199fe0dd3c22bfc8cba330a2d64b5d290992df"
+    "knowledge.sqlite": "6aff32b6816f37438dea9ab8628bc616e4256571985285ee36c1be14060e946a"
   }
 }
